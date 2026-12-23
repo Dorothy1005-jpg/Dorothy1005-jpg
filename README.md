@@ -12,8 +12,6 @@ I study **Data Science and Technology** at the Hong Kong University of Science a
 
 I built Qishi to keep my timer, tasks and music in one browser tab. I can switch between English and Chinese mid-session and review each day’s focus time and completed tasks on a monthly calendar.
 
-栖时是一间中英文自习室。我可以为每项任务单独设置专注和休息时长，随时切换语言，再从月历回顾每天的学习时间和完成的任务。
-
 [Open in English](https://qishi-study-desk-8246.tautpier16.chatgpt.site/?lang=en) · [进入中文版](https://qishi-study-desk-8246.tautpier16.chatgpt.site/?lang=zh) · [中文说明](https://github.com/Dorothy1005-jpg/Qishi-Study-Room/blob/main/README.zh-CN.md)
 
 ## [Lexora Pixel Edition](https://github.com/Dorothy1005-jpg/Lexora-Pixel-Edition)

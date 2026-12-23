@@ -8,6 +8,12 @@ I study **Data Science and Technology** at the Hong Kong University of Science a
 
 **Teaching** · As an undergraduate teaching assistant for COMP 1023, I help students work through Python exercises and design lab assignments with the teaching team.
 
+## [Qishi · 栖时](https://github.com/Dorothy1005-jpg/Qishi-Study-Room)
+
+I built Qishi to keep my study timer, tasks and music in one browser tab. Each task can have its own focus and break lengths. A monthly calendar shows how much time I spent studying and what I finished each day.
+
+[Open the study room](https://qishi-study-desk-8246.tautpier16.chatgpt.site/) · [中文说明](https://github.com/Dorothy1005-jpg/Qishi-Study-Room/blob/main/README.zh-CN.md)
+
 ## [Lexora Pixel Edition](https://github.com/Dorothy1005-jpg/Lexora-Pixel-Edition)
 
 An offline English writing assistant for Apple silicon Macs. Lexora checks text locally and turns proofreading into a journey through six pixel-art worlds.

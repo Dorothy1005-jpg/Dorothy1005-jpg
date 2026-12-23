@@ -1,4 +1,4 @@
-# Hi, I’m Xinyu Li
+# Hi, I’m Xinyu LI
 
 [Personal website](https://dorothy1005-jpg.github.io/) · [LinkedIn](https://www.linkedin.com/in/xinyu-li-hkust/)
 

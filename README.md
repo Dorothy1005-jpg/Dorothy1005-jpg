@@ -1,5 +1,7 @@
 # Hi, I’m Xinyu Li
 
+[Personal website](https://dorothy1005-jpg.github.io/) · [LinkedIn](https://www.linkedin.com/in/xinyu-li-hkust/)
+
 I study **Data Science and Technology** at the Hong Kong University of Science and Technology (HKUST), where I’m also a member of the **S.S. Chern Class** in mathematics. I expect to graduate in June 2029.
 
 **Research** · I’m working on session-based recommendation with Prof. Raymond Chi-Wing Wong through HKUST’s Undergraduate Research Opportunities Program. I’m interested in what the order of a few clicks can tell us about a person’s next choice.
@@ -18,7 +20,6 @@ I started out solving mathematics olympiad problems and won a gold medal at the 
 
 **Tools I use** · Python (NumPy, pandas, Matplotlib, PyTorch), C++, R and LaTeX
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/xinyu-li-hkust/)
 
 <details>
 <summary>中文简介</summary>

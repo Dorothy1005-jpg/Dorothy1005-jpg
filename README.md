@@ -16,18 +16,6 @@ Built with **C++17**, **Qt 6.8** and **BERT Tiny**. [Explore the latest release]
 
 ## Beyond the code
 
-I started out solving mathematics olympiad problems and won a gold medal at the 2023 China Girls’ Mathematical Olympiad. These days, I help curate learning materials for the Mathematics Students’ Club and arrange film tickets for the HKUST Film Society. I also enjoy hiking, photography and sound recording.
+I started out solving mathematics olympiad problems and won a gold medal at the 2023 China Girls’ Mathematical Olympiad. These days, I help curate learning materials for the Mathematics Students’ Club and work as a student helper at the Cheng Kar-Shun Robotics Institute. I also enjoy reading, photography and watching movies.
 
 **Tools I use** · Python (NumPy, pandas, Matplotlib, PyTorch), C++, R and LaTeX
-
-
-<details>
-<summary>中文简介</summary>
-
-我是 Xinyu Li，香港科技大学数据科学与技术本科生，也是数学陈省身班的一员。我在 Raymond Chi-Wing Wong 教授指导下研究基于会话的推荐系统，并担任 COMP 1023 Python 编程导论的本科生助教。
-
-我开发了 [Lexora Pixel Edition](https://github.com/Dorothy1005-jpg/Lexora-Pixel-Edition)，一款在 Mac 本地运行的英文校对工具。修改英文时，你也能在六个像素世界中展开冒险。
-
-我曾获 2023 年中国女子数学奥林匹克金牌。课余，我为数学学会整理学习资料，为电影学会联系发行商，也喜欢徒步、摄影和录音。
-
-</details>
